@@ -1,5 +1,11 @@
 # EMBERLINE TACTICS — 5 Maps · 3 Hero Classes · 2 Shrines · Rising Lava
 
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/apexs15/best-turn-based-tactics-game-20261213-entry/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/apexs15/best-turn-based-tactics-game-20261213-entry/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
+Bounty: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
+
 A turn-based tactics game in a volcanic ruin. Command a Blade, an Archer and a
 Pyro across five hand-built maps: blue tiles move, red tiles strike, purple
 tiles show where enemies can hit you next turn. Capture both shrines or break
