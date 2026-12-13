@@ -1,0 +1,13 @@
+/* Emberline Tactics page shell: one full-frame canvas, no scrolling. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #120806; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif; overflow: hidden;
+}
+#stage { width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+#board {
+  display: block; width: 100%; height: 100%;
+  background: #1a0d08; cursor: pointer; user-select: none;
+  box-shadow: 0 0 60px rgba(255, 90, 20, 0.25);
+}
